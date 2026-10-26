@@ -80,5 +80,18 @@ SCM/
 ├── .venv/              # Local environment, not tracked by Git
 ├── .gitignore          # Must exclude .venv/
 ├── README.md           # Setup instructions
-└── requirements.txt    # Python dependencies
+├──requirements.txt    # Python dependencies
+└── code/
+    ├── weekly_projects/
+    │   ├── member_1/
+    │   │   ├── week_01.ipynb
+    │   │   └── week_02.ipynb
+    │   ├── member_2/
+    │   │   ├── week_01.ipynb
+    │   │   └── week_02.ipynb
+    │   └── member_3/
+    │       └── ...
+    │
+    └── main_project/
+        └── main.ipynb
 ```
