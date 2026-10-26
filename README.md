@@ -1,1 +1,84 @@
 # SCM
+# Welcome to the Repository!
+
+Before you start coding, here's what you need to do to make sure everyone has the same setup and to avoid library-related bugs.
+
+## 🛠️ Initial Setup (One-Time Only)
+
+### 1. Create the Virtual Environment
+
+Open a terminal in the project directory and run:
+
+```bash
+python -m venv .venv
+```
+
+A `.venv` folder will be created. It is already ignored by Git thanks to the `.gitignore` file.
+
+---
+
+### 2. Activate the Environment in VS Code
+
+1. Press **`Ctrl + Shift + P`**.
+2. Type **`Python: Select Interpreter`**.
+3. Select the interpreter whose path contains **`.venv`**.
+
+**On Windows:** If you encounter a red error message when activating the terminal, open PowerShell as an **Administrator** and run:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+---
+
+### 3. Install the Required Dependencies
+
+Once you see `(.venv)` at the beginning of your terminal prompt, install all the project's dependencies by running:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 🔄 Workflow (For Everyone)
+
+### Adding a New Library
+
+If you need a new library (e.g., `seaborn`), always follow these three steps:
+
+1. **Install it:**
+   ```bash
+   pip install library_name
+   ```
+
+2. **Update the dependency list:**
+   ```bash
+   pip freeze > requirements.txt
+   ```
+
+3. **Share the changes:**
+
+   Commit and push the updated `requirements.txt` file to Git so everyone can access the new dependencies.
+
+### Getting the Latest Changes from Others
+
+When you run `git pull` and notice that the `requirements.txt` file has changed, simply run:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 📁 Project Structure
+
+The repository is organized as follows:
+
+```text
+SCM/
+├── .venv/              # Local environment, not tracked by Git
+├── .gitignore          # Must exclude .venv/
+├── README.md           # Setup instructions
+└── requirements.txt    # Python dependencies
+```
