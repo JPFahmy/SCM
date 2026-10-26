@@ -71,6 +71,24 @@ pip install -r requirements.txt
 
 ---
 
+## Biogeme Generated Files
+
+Biogeme automatically generates output files during model estimation, such as `.html`, `.yaml`, and `.iter` files, as well as configuration files such as `biogeme.toml`.
+
+To keep the Git repository clean and focused on source code and notebooks, these generated files are ignored by Git in the `code/weekly_projects/` directory and its subdirectories.
+
+**Important:**
+- These files are still generated and saved locally on your computer when running Biogeme.
+- They can be opened and used locally to inspect estimation results.
+- They are not included in Git commits or pushed to the remote repository, as long as they remain untracked and ignored by Git.
+- The ignore rules are specific to `code/weekly_projects/` and do not automatically apply to `code/main_project/`.
+
+This setup helps prevent automatically generated files from cluttering the shared repository while allowing each team member to run and inspect their models locally.
+
+**Note:** `.gitignore` does not delete local files or provide a backup. If estimation results need to be shared with the team, they should be exported or committed explicitly using an agreed-upon workflow.
+
+---
+
 ## 📁 Project Structure
 
 The repository is organized as follows:

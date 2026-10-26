@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Biogeme generated files in weekly projects only
+code/weekly_projects/**/*.iter
+code/weekly_projects/**/biogeme.toml
+code/weekly_projects/**/*.html
+code/weekly_projects/**/*.yaml
