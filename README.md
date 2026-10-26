@@ -81,6 +81,17 @@ SCM/
 ├── .gitignore          # Must exclude .venv/
 ├── README.md           # Setup instructions
 ├──requirements.txt    # Python dependencies
+│
+├── data/
+│   ├── week3/
+│   │   ├── bike_metro_class.csv
+│   │   └── Binary_week3.xlsx
+│   ├── week4/
+│   │   └── MNL_Week4.csv
+│   ├── week5/
+│   │   └── 
+│   └── README.md              # Optional: dataset descriptions
+│
 └── code/
     ├── weekly_projects/
     │   ├── member_1/
