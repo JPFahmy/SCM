@@ -224,3 +224,9 @@ code/weekly_projects/**/*.iter
 code/weekly_projects/**/biogeme.toml
 code/weekly_projects/**/*.html
 code/weekly_projects/**/*.yaml
+
+# Biogeme generated files in the main project
+code/main_project/**/*.iter
+code/main_project/**/biogeme.toml
+code/main_project/**/*.html
+code/main_project/**/*.yaml
