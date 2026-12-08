@@ -1,0 +1,3 @@
+Design,Number of tasks,D-error,Inverse D-error,Information-matrix rank
+Unrestricted search (best found),9,0.25660011963983365,3.8971143170299745,4
+Trade-off only (all eligible pairs),9,0.37911055753743583,2.637752972366784,4

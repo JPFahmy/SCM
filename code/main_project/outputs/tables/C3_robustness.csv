@@ -1,0 +1,6 @@
+Sample,People,Choices,Base B_RET,Base B_CO2,Base WTP,Final x impact_high,Final x climate_high,Final x has_invested
+Full sample,76,684,0.637***,-0.879***,1.38,-0.908**,-0.713*,0.967***
+Without scenario 8 (repeat),76,608,0.628***,-0.859***,1.37,-0.942**,-0.812**,1.012***
+Without S6/S8 inconsistent,70,630,0.620***,-0.847***,1.37,-1.007**,-0.687*,0.963**
+Without wrong financial answers,69,621,0.638***,-0.901***,1.41,-1.020***,-0.624,1.024***
+Without non-traders,44,396,1.135***,-2.072***,1.83,-0.176,-0.414,0.750**

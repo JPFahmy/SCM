@@ -229,3 +229,9 @@ code/weekly_projects/**/*.yaml
 code/geopolis_project/*.html
 code/geopolis_project/*.yaml
 code/geopolis_project/*.iter
+
+# Biogeme generated files in the main project
+code/main_project/**/*.iter
+code/main_project/**/biogeme.toml
+code/main_project/**/*.html
+code/main_project/**/*.yaml

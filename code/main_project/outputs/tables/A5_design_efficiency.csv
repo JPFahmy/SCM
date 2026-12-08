@@ -1,0 +1,4 @@
+Design,Tasks,Rank (K = 4),D-error,Relative efficiency vs planned (%)
+Planned (9 trade-off pairs),9,4,0.379,100.0
+Administered (8 distinct + 1 repeat),9,4,0.413,91.872
+8 distinct pairs only,8,4,0.463,81.948

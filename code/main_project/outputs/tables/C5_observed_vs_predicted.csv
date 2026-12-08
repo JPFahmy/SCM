@@ -1,0 +1,5 @@
+return_gap,co2_gap_100kg,choices,observed share green,predicted (panel MNL)
+2,1.0,304,0.408,0.403
+2,2.0,228,0.61,0.619
+4,1.0,76,0.132,0.159
+4,2.0,76,0.342,0.312

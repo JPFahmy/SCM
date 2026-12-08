@@ -1,0 +1,8 @@
+block,variable,people with it (of 76),interaction beta,robust p (panel),LR p (rows as indep.),WTP without,WTP with,passes Bonferroni
+Exploratory,main motive: financial,63,1.3028,0.0028,0.0,2.957,1.1353,True
+Exploratory,has invested before,47,0.6692,0.0093,0.0,2.0117,1.0175,False
+Exploratory,experience moderate or more,28,0.417,0.0857,0.0001,1.6195,0.9773,False
+Exploratory,female,23,-0.339,0.1626,0.0034,1.2247,1.7502,False
+Exploratory,ESG familiarity 4-5,15,0.0967,0.7546,0.4626,1.41,1.2583,False
+H3 (pre-specified),positive impact important (4-5),41,-1.1167,0.0,0.0,0.5866,2.1048,True
+H3 (pre-specified),climate concern 4-5,45,-0.8781,0.0002,0.0,0.6411,1.907,True
