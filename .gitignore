@@ -224,3 +224,8 @@ code/weekly_projects/**/*.iter
 code/weekly_projects/**/biogeme.toml
 code/weekly_projects/**/*.html
 code/weekly_projects/**/*.yaml
+
+# Biogeme output files (regenerated at each estimation)
+code/geopolis_project/*.html
+code/geopolis_project/*.yaml
+code/geopolis_project/*.iter
