@@ -1,0 +1,17 @@
+,"H3 block, binary","H3 block, score","H3 block, three groups (post hoc)"
+AIC,433.3,430.4,427.9
+Adjusted rho2,0.543,0.546,0.549
+BIC,449.2,446.3,451.8
+B_CO2,-1.859*** (0.245),-1.923*** (0.240),-1.930*** (0.244)
+B_CO2_x_climate_4,,,-0.019 (0.267)
+B_CO2_x_climate_5,,,-0.577 (0.448)
+B_CO2_x_climate_c,,-0.098 (0.181),
+B_CO2_x_climate_high,-0.182 (0.283),,
+B_CO2_x_impact_4,,,-0.085 (0.271)
+B_CO2_x_impact_5,,,-0.552 (0.329)
+B_CO2_x_impact_c,,-0.173 (0.122),
+B_CO2_x_impact_high,-0.200 (0.282),,
+B_RET,1.153*** (0.131),1.166*** (0.133),1.193*** (0.136)
+Log-likelihood,-212.65,-211.20,-207.93
+Parameters (K),4,4,6
+rho2,0.551,0.555,0.561

@@ -1,0 +1,13 @@
+Block,Test,LR,df,p-value
+Climate,A binary vs C level dummies,39.51,2,0.0
+Climate,B score vs C level dummies,5.44,2,0.0658
+Climate,A binary vs D three groups,36.37,1,0.0
+Climate,D three groups vs C level dummies,3.14,1,0.0764
+Impact,A binary vs C level dummies,25.31,2,0.0
+Impact,B score vs C level dummies,6.6,2,0.0368
+Impact,A binary vs D three groups,24.33,1,0.0
+Impact,D three groups vs C level dummies,0.98,1,0.3232
+H3 block (climate + impact),A binary vs C level dummies,46.07,4,0.0
+H3 block (climate + impact),B score vs C level dummies,15.03,4,0.0046
+H3 block (climate + impact),A binary vs D three groups,45.53,2,0.0
+H3 block (climate + impact),D three groups vs C level dummies,0.54,2,0.7618
