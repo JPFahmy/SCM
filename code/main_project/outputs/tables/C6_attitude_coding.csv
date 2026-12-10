@@ -1,0 +1,13 @@
+Block,Coding,K,LL,Adjusted rho2,AIC,BIC,B_CO2,"Interactions (robust p, panel)"
+Climate,A binary,3,-405.58,0.138,817.2,830.8,-0.445,climate_high = -0.88 (p = 0.000)
+Climate,B score,3,-388.55,0.174,783.1,796.7,-0.577,climate_c = -0.66 (p = 0.000)
+Climate,C level dummies,5,-385.83,0.176,781.7,804.3,-0.608,climate_12 = 0.40 (p = 0.448); climate_4 = -0.56 (p = 0.027); climate_5 = -1.68 (p = 0.001)
+Climate,D three groups,4,-387.4,0.174,782.8,800.9,-0.526,climate_4 = -0.64 (p = 0.010); climate_5 = -1.76 (p = 0.001)
+Impact,A binary,3,-387.38,0.177,780.8,794.3,-0.431,impact_high = -1.12 (p = 0.000)
+Impact,B score,3,-378.02,0.196,762.0,775.6,-0.684,impact_c = -0.66 (p = 0.000)
+Impact,C level dummies,5,-374.72,0.199,759.4,782.1,-0.551,impact_12 = 0.18 (p = 0.632); impact_4 = -0.80 (p = 0.008); impact_5 = -1.70 (p = 0.000)
+Impact,D three groups,4,-375.21,0.2,758.4,776.5,-0.492,impact_4 = -0.86 (p = 0.002); impact_5 = -1.76 (p = 0.000)
+H3 block (climate + impact),A binary,4,-381.34,0.187,770.7,788.8,-0.286,climate_high = -0.47 (p = 0.087); impact_high = -0.90 (p = 0.001)
+H3 block (climate + impact),B score,4,-365.82,0.22,739.6,757.8,-0.552,climate_c = -0.41 (p = 0.024); impact_c = -0.48 (p = 0.001)
+H3 block (climate + impact),C level dummies,8,-358.31,0.227,732.6,768.8,-0.489,climate_12 = 0.13 (p = 0.798); climate_4 = -0.18 (p = 0.541); climate_5 = -1.17 (p = 0.024); impact_12 = 0.07 (p = 0.861); impact_4 = -0.66 (p = 0.050); impact_5 = -1.41 (p = 0.001)
+H3 block (climate + impact),D three groups,6,-358.58,0.231,729.2,756.3,-0.436,climate_4 = -0.19 (p = 0.489); climate_5 = -1.20 (p = 0.020); impact_4 = -0.70 (p = 0.016); impact_5 = -1.44 (p = 0.000)

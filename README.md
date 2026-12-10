@@ -75,13 +75,12 @@ pip install -r requirements.txt
 
 Biogeme automatically generates output files during model estimation, such as `.html`, `.yaml`, and `.iter` files, as well as configuration files such as `biogeme.toml`.
 
-To keep the Git repository clean and focused on source code and notebooks, these generated files are ignored by Git in the `code/weekly_projects/` directory and its subdirectories.
+To keep the Git repository clean and focused on source code and notebooks, these generated files are ignored by Git in `code/weekly_projects/`, `code/main_project/` (they are written to `code/main_project/outputs/biogeme/`) and `code/geopolis_project/`.
 
 **Important:**
 - These files are still generated and saved locally on your computer when running Biogeme.
 - They can be opened and used locally to inspect estimation results.
 - They are not included in Git commits or pushed to the remote repository, as long as they remain untracked and ignored by Git.
-- The ignore rules are specific to `code/weekly_projects/` and do not automatically apply to `code/main_project/`.
 
 This setup helps prevent automatically generated files from cluttering the shared repository while allowing each team member to run and inspect their models locally.
 
@@ -95,32 +94,39 @@ The repository is organized as follows:
 
 ```text
 SCM/
-├── .venv/              # Local environment, not tracked by Git
-├── .gitignore          # Must exclude .venv/
-├── README.md           # Setup instructions
-├──requirements.txt    # Python dependencies
+├── .venv/                      # Local environment, not tracked by Git
+├── .gitignore
+├── README.md                   # Setup instructions
+├── requirements.txt            # Python dependencies
 │
 ├── data/
-│   ├── week3/
-│   │   ├── bike_metro_class.csv
-│   │   └── Binary_week3.xlsx
-│   ├── week4/
-│   │   └── MNL_Week4.csv
-│   ├── week5/
-│   │   └── 
-│   └── README.md              # Optional: dataset descriptions
+│   ├── DCE/
+│   │   ├── Investment Preferences Survey_ ... (réponses).xlsx   # raw survey export (76 responses)
+│   │   └── DCE_estimation_data.csv                              # dataset used for estimation (written by 02)
+│   ├── GEOPOLIS/
+│   │   ├── SCM_2026_transactions_student_FINAL.xlsx
+│   │   └── SCM_menus_sustainability_student_FINAL.xlsx
+│   └── week3/, week4/, week5/  # data of the weekly exercises
 │
 └── code/
-    ├── weekly_projects/
-    │   ├── member_1/
-    │   │   ├── week_01.ipynb
-    │   │   └── week_02.ipynb
-    │   ├── member_2/
-    │   │   ├── week_01.ipynb
-    │   │   └── week_02.ipynb
-    │   └── member_3/
-    │       └── ...
+    ├── weekly_projects/        # weekly exercises (one folder per member)
     │
-    └── main_project/
-        └── main.ipynb
+    ├── main_project/           # Part 1: DCE on investment funds
+    │   ├── 01_DCE_design.ipynb       # design of the choice experiment
+    │   ├── 02_DCE_estimation.ipynb   # data preparation, models and results
+    │   └── outputs/
+    │       ├── design/         # design files written by 01 (CSV)
+    │       ├── tables/         # result tables written by 02 (CSV)
+    │       ├── figures/        # figures written by 02 (PNG)
+    │       └── biogeme/        # Biogeme result files (.html, .yaml, .iter), not tracked by Git
+    │
+    └── geopolis_project/       # Part 2: Géopolis cafeteria choices
+        ├── geopolis_model.ipynb
+        └── output/             # choice datasets (long and wide format)
 ```
+
+## ▶️ How to Reproduce Part 1 (DCE)
+
+1. Install the environment (see *Initial Setup* above).
+2. *(Optional)* Run `code/main_project/01_DCE_design.ipynb`: it regenerates the design files in `outputs/design/`. The estimation notebook does not need them.
+3. Run `code/main_project/02_DCE_estimation.ipynb` from top to bottom. It reads the raw survey export in `data/DCE/`, writes the estimation dataset `data/DCE/DCE_estimation_data.csv`, the tables in `outputs/tables/`, the figures in `outputs/figures/` and the Biogeme files in `outputs/biogeme/`.
