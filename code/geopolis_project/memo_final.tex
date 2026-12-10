@@ -35,9 +35,13 @@ This required four assumptions. A lunch ticket with a main dish (a plate, the sa
 
 From 119,931 transaction lines we obtain 44,848 menu choices and 6,067 opt-outs, and after removing multi-menu tickets an estimation sample of 47,546 choices made by 4,686 customers over 146 days. Several checks support this construction. Each ticket belongs to a single day, customer and meal period, every chosen menu was on offer that day, our daily sales follow the kitchen's count of dishes served (correlation of 0.85), and choice shares by dish type and Eco class are close to the shares in the offer.
 
-\section{Research question}
+\section{Research question \& literature}
 
-We ask how far price and sustainability influence lunch-menu choices at Géopolis, and whether students react more to prices. We expect a higher price to lower the probability of choosing a menu (H1), a higher Eco score, displayed to customers on a 0 to 100 scale, to raise it (H2), and students to be more price-sensitive than other customers (H3).
+We ask how price and sustainability influence lunch-menu choices at Géopolis, and whether students are more price-sensitive than other customers. We expect higher prices to reduce the probability of choosing a menu (H1), higher Eco scores to increase it (H2), and students to be more price-sensitive (H3).
+
+Catarci et al. (2024), using two smartphone-based experiments with students at ZHAW, show that price effects partly depend on individual meal preferences. Similarly, a field experiment across four EPFL cafeterias by Salvi et al. (2025) finds that price incentives increase vegetarian meal choices, with students responding more strongly than staff. These findings support our hypotheses on price sensitivity (H1 and H3).
+
+Environmental labels can also affect food choices. Brunner et al. (2018) find that carbon labels reduce the selection of high-emission meals in a university restaurant. Lohmann et al. (2022), analysing over 80,000 choices across five university cafeterias, also find that carbon labels shift choices away from high-carbon meals. Although these studies examine carbon labels rather than the Eco score used at Géopolis, they motivate our hypothesis on sustainability information (H2).
 
 \section{Model and identification}
 
@@ -111,7 +115,16 @@ Better data could solve much of this. A short experiment at Géopolis, rotating 
 
 Overall, neither price nor a displayed Eco score strongly steers Géopolis customers towards the most sustainable menus. The dishes matter more: offering more low-impact recipes that customers actually like, such as the tofu massaman curry (one of the most chosen dishes, with a score of 93), may do more than price incentives.
 
-\vfill
 {\footnotesize\itshape Use of AI: Claude (Anthropic) helped with coding, debugging and reviewing the analysis. All modelling choices, interpretations and conclusions are our own.\par}
+
+\section{References}
+
+Brunner, F., Kurz, V., Bryngelsson, D. \& Hedenus, F. (2018). Carbon label at a university restaurant: Label implementation and evaluation. \textit{Ecological Economics}, 146, 658--667.
+
+Catarci, D., Laasner Vogt, L. \& Reijnen, E. (2024). Online food choices: When do ``recommended by'' labels work? \textit{Foods}, 13(6), 928.
+
+Lohmann, P. M., Gsottbauer, E., Doherty, A. \& Kontoleon, A. (2022). Do carbon footprint labels promote climatarian diets? Evidence from a large-scale field experiment. \textit{Journal of Environmental Economics and Management}, 114, 102693.
+
+Salvi, F., Russo, G., Barla, A., Moreau, V. \& West, R. (2025). Carrot, stick, or both? Price incentives for sustainable food choice in competitive environments. \textit{arXiv preprint}, arXiv:2512.13174.
 
 \end{document}
